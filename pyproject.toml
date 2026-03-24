@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dream-ai-sdk"
+version = "0.1.0"
+description = "One Photo + One Script = Professional AI Video in Minutes"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [{name = "DEMAND AI", email = "support@demandapp.net"}]
+keywords = ["ai", "video", "generation", "digital-human", "avatar", "sdk"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.urls]
+Homepage = "https://dream.hmyk.ai"
+Repository = "https://github.com/nicekate/dream-ai-sdk"
+
+[tool.setuptools.packages.find]
+include = ["dream_ai*"]
